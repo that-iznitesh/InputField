@@ -1,5 +1,5 @@
 
-import React, { useState } from "react";
+import { useState } from "react";
 import InputField from "./components/IntputField";
 
 export default function App() {
